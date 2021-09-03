@@ -1,5 +1,5 @@
 ### Hi there I'm Recep 👋  
-
+###### I'm an electronics engineer who really enjoys coding.
 <div>
 <a href="https://linkedin.com/in/recepfirincioglu">
   <img alt="LinkedIn" title="LinkedIn" height="22" width="22" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg">
@@ -19,9 +19,8 @@
 </a> -->
 </div>
 
-## About me
-- 🌱 I’m currently learning German
-- 👨‍💻 Mostly working on Android, Kotlin!
+## Something about me
+- 🌱 Mostly working on Android, Kotlin!
 - 🦈 Fun fact: Completely scuba addict 
 - ✍️ Write stuff on [Medium](https://medium.com/@recepfirincioglu)
 
@@ -54,11 +53,6 @@
 </p>
 
 
-
-
-
-
-
 <!--
 **recfr/recfr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -78,4 +72,5 @@ Here are some ideas to get you started:
 <p align="center"> 
   <img width="400px" src="https://github-readme-stats.vercel.app/api?username=recfr&show_icons=true&theme=tokyonight" />
 </p>
+
 -->
