@@ -19,7 +19,7 @@
 </a> -->
 </div>
 
-## Something about me
+## About me
 - 🌱 Mostly working on Android, Kotlin!
 - 🦈 Fun fact: Completely scuba addict 
 - ✍️ Write stuff on [Medium](https://medium.com/@recepfirincioglu)
