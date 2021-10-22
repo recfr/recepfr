@@ -1,5 +1,5 @@
-### Hi there I'm Recep 👋  
-###### I'm an electronics engineer who really enjoys coding.
+## Hi there I'm Recep 👋  
+ I'm an electronics engineer who really enjoys coding.
 <div>
 <a href="https://linkedin.com/in/recepfirincioglu">
   <img alt="LinkedIn" title="LinkedIn" height="22" width="22" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg">
@@ -9,18 +9,13 @@
   <img alt="Recep's Medium" height="22" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.9.0/icons/medium.svg" />
 </a>
 
-
-<a href="https://instagram.com/@recepfirincioglu">
-  <img alt="Recep's Instagram" height="22" width="22px" src="https://user-images.githubusercontent.com/58929094/131965579-18b22d78-278e-44af-beb9-19991480a9c9.png" />
-</a>
-<!--
 <a href="https://hyperskill.org/profile/2363513">
   <img alt="Recep's HyperSkill" height="22" width="22px" src="https://user-images.githubusercontent.com/58929094/131966240-7f4f3605-b3d6-4db9-8922-e5eb6b56521f.png" />
-</a> -->
+</a>  
 </div>
 
 ## About me
-- 🌱 Mostly working on Android, Kotlin!
+- 🐱‍👤 Mostly working on Android, Kotlin and Python!
 - 🦈 Fun fact: Completely scuba addict 
 - ✍️ Write stuff on [Medium](https://medium.com/@recepfirincioglu)
 
@@ -49,28 +44,5 @@
 </div>
 
 <p align="center"> 
-  <img alt="GIF" width="300px" src="https://user-images.githubusercontent.com/58929094/131986913-18b642e2-7827-4352-9dba-9998bc030449.gif">
+  <img alt="GIF" width="290px" src="https://user-images.githubusercontent.com/58929094/131986913-18b642e2-7827-4352-9dba-9998bc030449.gif">
 </p>
-
-
-<!--
-**recfr/recfr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on improving my techskill;
-- 🌱 I’m currently learning 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-![Profile views](https://gpvc.arturio.dev/recfr)  
-
-<p align="center"> 
-  <img width="400px" src="https://github-readme-stats.vercel.app/api?username=recfr&show_icons=true&theme=tokyonight" />
-</p>
-
--->
