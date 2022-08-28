@@ -1,5 +1,5 @@
 ## Hi there I'm Recep 👋  
- I'm an electronics engineer who really enjoys coding.
+ I'm an electronics engineer who really enjoys coding. \nCurrently working for automotive industry, besides coding for my private projects.
 <div>
 <a href="https://linkedin.com/in/recepfirincioglu">
   <img alt="LinkedIn" title="LinkedIn" height="22" width="22" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg">
