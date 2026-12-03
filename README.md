@@ -3,7 +3,7 @@
  <p>Currently working for automotive industry, besides coding for my private projects.</p>
 <div>
 <a href="https://linkedin.com/in/recepfirincioglu">
-  <img alt="LinkedIn" title="LinkedIn" height="22" width="22" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg">
+  <img alt="LinkedIn" title="LinkedIn" height="22" width="22" src="https://github.com/user-attachments/assets/b1edc215-2c0f-40c3-9fee-8a40cb96d675">
 </a>
 
 <a href="https://medium.com/@recepfirincioglu">
@@ -16,8 +16,8 @@
 </div>
 
 ## About me
-- 🐱‍👤 Mostly working on Android, Kotlin and Python!
-- 🦈 Fun fact: Completely scuba addict 
+- 🐱‍👤 I mainly work on electronics and embedded software development, but I also enjoy playing around with Kotlin and Python.
+- 🦈 Fun fact: 100% scuba addict 
 - ✍️ Write stuff on [Medium](https://medium.com/@recepfirincioglu)
 
 
